@@ -127,7 +127,7 @@ As a safety net, the app also compares its meetings with Cal.com on a schedule, 
 1. The group replies with a topic and members, and adds an architecture file.
 2. Niv approves or returns each one with a note, at any time and independently of a meeting.
 3. A group not approved by the deadline rises to the top.
-4. The app shows what each group is missing. A button opens WhatsApp with a prepared message, and Niv sends it himself. There are no automatic reminders.
+4. The app shows what each group is missing. A button opens WhatsApp with a prepared message, and Niv sends it. There are no automatic reminders.
 5. On the presentation evening: a screen for each group with a 15-minute timer and notes that save as they are typed.
 6. Feedback and a grade, then a summary email to the college. Niv sees the email before it is sent.
 
@@ -196,7 +196,7 @@ Checked in documentation on 22 December 2026. Nothing was tested with a real acc
 **Also to test**
 
 - Invitations and confirmation emails show Israel time and nothing about Niv's own time zone. The booking page lock is documented, but its effect on emails is not.
-- Cal.com does not follow redirects when it sends a webhook, so an Apps Script address may be recorded as failed even though the data arrived. The proxy avoids this.
+- Cal.com's [published code](https://github.com/calcom/cal.com/blob/main/packages/features/webhooks/lib/sendPayload.ts) does not follow redirects when it sends a webhook, so an Apps Script address may be recorded as failed even though the data arrived. The proxy avoids this.
 
 ## Design
 
