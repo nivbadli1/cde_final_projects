@@ -14,7 +14,7 @@ Everything is in English, left to right: admin and student screens, emails, What
 
 ## Components
 
-Everything runs in Niv's Google account, with no extra server.
+Everything runs in Niv's personal Google account (not Workspace), with no extra server. Apps Script can email up to 100 recipients a day from a personal account ([Google quotas](https://developers.google.com/apps-script/guides/services/quotas)), sign-in codes included.
 
 | Component | Role |
 |---|---|
@@ -143,6 +143,17 @@ Actions: `list_status`, `list_meetings`, `approve_meeting`, `reject_meeting`, `m
 ## Design
 
 The level of a professional product for a private college: clean, restrained, precise typography, without the look of an automatic template. The first two drafts were rejected as childish. Combine the Impeccable and Frontend Design skills, use [Apple Design](https://github.com/emilkowalski/skills/tree/main/skills/apple-design) for motion only, and show Niv one screen before continuing to the rest.
+
+### Admin screens
+
+- The home screen answers one question: where does each group stand, and who is in trouble. All groups are listed, problems first. Approved groups are collapsed.
+- Waiting decisions are one slim bar at the top, which opens a simple list. The agent handles most meeting approvals.
+- Each group has its own page with topic, architecture, meetings, submissions, notes and history. All actions are there: approve, return with a note, WhatsApp reminder.
+- On a phone, a bottom tab bar: Groups, Calendar, Presentation evening, Settings.
+- The signature of the app is a pipeline of four connected stages: Topic, Architecture, Meeting, Submission. Each stage is visibly done, waiting for Niv, needs changes, or not started. It appears everywhere a group appears.
+- One accent colour for actions, and separate status colours. A status that needs attention is never grey.
+- Show, don't write: the architecture as a thumbnail, members as initials, the deadline as a progress line.
+- Background, surface and raised elements look different. No emoji, illustrations or gradients.
 
 ## Development
 
